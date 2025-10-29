@@ -1,0 +1,50 @@
+.map-container {
+  position: relative;
+  height: calc(100vh - 60px); 
+  width: 100%;
+  overflow: hidden;
+}
+
+.map {
+  height: 100%;
+  width: 100%;
+  z-index: 1; 
+}
+
+.vehicle-icon {
+  font-size: 22px;
+}
+
+
+.loading-text {
+  text-align: center;
+  margin-top: 50px;
+  color: #333;
+}
+
+
+.controls-overlay {
+  position: absolute;
+  top: 90px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 12px 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 9999; 
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 200px;
+}
+
+
+@media (max-width: 600px) {
+  .controls-overlay {
+    top: 80px;
+    right: 10px;
+    min-width: 150px;
+    padding: 8px;
+  }
+}
+
